@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5fd51582883a7dd4c712c1cb1a97977c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-textpath@1.2.3/leaflet.textpath.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5fd51582883a7dd4c712c1cb1a97977c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5fd51582883a7dd4c712c1cb1a97977c = L.map(
+                "map_5fd51582883a7dd4c712c1cb1a97977c",
+                {
+                    center: [12.9323, 77.6275],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7b8afa91e87e2858e55f6d1f05f9fa3a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7b8afa91e87e2858e55f6d1f05f9fa3a.addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+            var circle_marker_221526768607ec20ace89369931ae8a0 = L.circleMarker(
+                [12.9323, 77.6275],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+        var popup_4e756c9742a2f5cfcd2df542ac1b3078 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a114b5b8350813e483ebc7c1952ea230 = $(`<div id="html_a114b5b8350813e483ebc7c1952ea230" style="width: 100.0%; height: 100.0%;">163.53.76.86 Bengaluru, India RTT: ? ms</div>`)[0];
+                popup_4e756c9742a2f5cfcd2df542ac1b3078.setContent(html_a114b5b8350813e483ebc7c1952ea230);
+            
+        
+
+        circle_marker_221526768607ec20ace89369931ae8a0.bindPopup(popup_4e756c9742a2f5cfcd2df542ac1b3078)
+        ;
+
+        
+    
+    
+            var poly_line_c74545cb1ccc5a63136019fc6797a901 = L.polyline(
+                [[12.9323, 77.6275], [28.1454, 77.3281]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+            poly_line_c74545cb1ccc5a63136019fc6797a901.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var circle_marker_0b2a896e459dd2de60a7853a751e74d8 = L.circleMarker(
+                [18.5211, 73.8502],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+        var popup_dbbe47b7500e3cbb1411182090842549 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7931d2d0f9fc1e044c5316ac2f927261 = $(`<div id="html_7931d2d0f9fc1e044c5316ac2f927261" style="width: 100.0%; height: 100.0%;">42.104.103.38 Pune, India RTT: 6.333333333333333 ms</div>`)[0];
+                popup_dbbe47b7500e3cbb1411182090842549.setContent(html_7931d2d0f9fc1e044c5316ac2f927261);
+            
+        
+
+        circle_marker_0b2a896e459dd2de60a7853a751e74d8.bindPopup(popup_dbbe47b7500e3cbb1411182090842549)
+        ;
+
+        
+    
+    
+            var poly_line_471e7dce0c9f17cdc0420dd3388ca937 = L.polyline(
+                [[28.1454, 77.3281], [18.5211, 73.8502]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+            poly_line_471e7dce0c9f17cdc0420dd3388ca937.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var poly_line_ad079e2f46fcf64658c286b7fbc791bf = L.polyline(
+                [[18.5211, 73.8502], [17.3932, 78.4917]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+            poly_line_ad079e2f46fcf64658c286b7fbc791bf.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var circle_marker_fd36a8480dfe9d0ff7729a0c81588668 = L.circleMarker(
+                [19.0521, 73.0638],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+        var popup_f0cfd96a979bdc891aa9de3d13504115 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_205f4fc74dd5362f1147cd14690a836d = $(`<div id="html_205f4fc74dd5362f1147cd14690a836d" style="width: 100.0%; height: 100.0%;">118.185.4.105 Kharghar, India RTT: 41.666666666666664 ms</div>`)[0];
+                popup_f0cfd96a979bdc891aa9de3d13504115.setContent(html_205f4fc74dd5362f1147cd14690a836d);
+            
+        
+
+        circle_marker_fd36a8480dfe9d0ff7729a0c81588668.bindPopup(popup_f0cfd96a979bdc891aa9de3d13504115)
+        ;
+
+        
+    
+    
+            var poly_line_5560fd5dffaf81d8822c431672a3eeeb = L.polyline(
+                [[17.3932, 78.4917], [19.0521, 73.0638]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+            poly_line_5560fd5dffaf81d8822c431672a3eeeb.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var circle_marker_dde11628999485a68643b641c5fe7bb7 = L.circleMarker(
+                [12.9323, 77.6275],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+        var popup_992ad61576777dcbd4027170b442788d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b88828dc4c2633dfa76e62b4e9830d0e = $(`<div id="html_b88828dc4c2633dfa76e62b4e9830d0e" style="width: 100.0%; height: 100.0%;">163.53.76.86 Bengaluru, India RTT: 48.0 ms</div>`)[0];
+                popup_992ad61576777dcbd4027170b442788d.setContent(html_b88828dc4c2633dfa76e62b4e9830d0e);
+            
+        
+
+        circle_marker_dde11628999485a68643b641c5fe7bb7.bindPopup(popup_992ad61576777dcbd4027170b442788d)
+        ;
+
+        
+    
+    
+            var poly_line_dd571482ccd4947e711862251857ca58 = L.polyline(
+                [[19.0521, 73.0638], [12.9323, 77.6275]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_5fd51582883a7dd4c712c1cb1a97977c);
+        
+    
+            poly_line_dd571482ccd4947e711862251857ca58.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+</script>
+</html>

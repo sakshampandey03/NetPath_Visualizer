@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f7ec32a44633478193aa6c589c6e0660 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-textpath@1.2.3/leaflet.textpath.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f7ec32a44633478193aa6c589c6e0660" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f7ec32a44633478193aa6c589c6e0660 = L.map(
+                "map_f7ec32a44633478193aa6c589c6e0660",
+                {
+                    center: [39.03, -77.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3ed61814a57d0ec30d79be46bbfd8e84 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3ed61814a57d0ec30d79be46bbfd8e84.addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+            var circle_marker_668c3b5c039053f56541e5c296367a2e = L.circleMarker(
+                [39.03, -77.5],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+        var popup_e4de7cb1d2a3fc5b513fe8299fb3bf96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bfb03820b79f7440608f9701c56312fd = $(`<div id="html_bfb03820b79f7440608f9701c56312fd" style="width: 100.0%; height: 100.0%;">8.8.8.8 Ashburn, United States RTT: ? ms</div>`)[0];
+                popup_e4de7cb1d2a3fc5b513fe8299fb3bf96.setContent(html_bfb03820b79f7440608f9701c56312fd);
+            
+        
+
+        circle_marker_668c3b5c039053f56541e5c296367a2e.bindPopup(popup_e4de7cb1d2a3fc5b513fe8299fb3bf96)
+        ;
+
+        
+    
+    
+            var poly_line_64e898dbb32db7baa41dd734b1c85bbe = L.polyline(
+                [[39.03, -77.5], [28.1454, 77.3281]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+            poly_line_64e898dbb32db7baa41dd734b1c85bbe.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var circle_marker_3c6ddb8120db6f6e78cddbb1117013e9 = L.circleMarker(
+                [18.5211, 73.8502],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+        var popup_fec3b3558e542c52e15092f3dd979a1b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d56c997505fc23919e79e8bf1a5938f0 = $(`<div id="html_d56c997505fc23919e79e8bf1a5938f0" style="width: 100.0%; height: 100.0%;">42.104.103.38 Pune, India RTT: 14.0 ms</div>`)[0];
+                popup_fec3b3558e542c52e15092f3dd979a1b.setContent(html_d56c997505fc23919e79e8bf1a5938f0);
+            
+        
+
+        circle_marker_3c6ddb8120db6f6e78cddbb1117013e9.bindPopup(popup_fec3b3558e542c52e15092f3dd979a1b)
+        ;
+
+        
+    
+    
+            var poly_line_dc18526752a78f59ee3d624e46e796a6 = L.polyline(
+                [[28.1454, 77.3281], [18.5211, 73.8502]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+            poly_line_dc18526752a78f59ee3d624e46e796a6.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var poly_line_707b058487b08239f7a356861b31588b = L.polyline(
+                [[18.5211, 73.8502], [17.3932, 78.4917]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+            poly_line_707b058487b08239f7a356861b31588b.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var circle_marker_57d9538386983e5da268a7b9df45b03f = L.circleMarker(
+                [37.4225, -122.085],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+        var popup_257499348b6185789cc4fec1043a1ce0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d2f3b8d8d16a5f7b04483ebd5a0ec10 = $(`<div id="html_8d2f3b8d8d16a5f7b04483ebd5a0ec10" style="width: 100.0%; height: 100.0%;">142.250.47.104 Mountain View, United States RTT: 13.0 ms</div>`)[0];
+                popup_257499348b6185789cc4fec1043a1ce0.setContent(html_8d2f3b8d8d16a5f7b04483ebd5a0ec10);
+            
+        
+
+        circle_marker_57d9538386983e5da268a7b9df45b03f.bindPopup(popup_257499348b6185789cc4fec1043a1ce0)
+        ;
+
+        
+    
+    
+            var poly_line_756e58c0e263038018db27477333ce8d = L.polyline(
+                [[17.3932, 78.4917], [37.4225, -122.085]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+            poly_line_756e58c0e263038018db27477333ce8d.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var poly_line_9d89f0e3007667800a7db5b8340276b8 = L.polyline(
+                [[37.4225, -122.085], [37.4225, -122.085]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+            poly_line_9d89f0e3007667800a7db5b8340276b8.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var circle_marker_a5b4f4d9fe2133b6a04e6381bc5dbc2d = L.circleMarker(
+                [37.4225, -122.085],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+        var popup_e67461a115266b59fffb2c2aa7152fc1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d0f4c37973140fd6bd484c5a52f6ca53 = $(`<div id="html_d0f4c37973140fd6bd484c5a52f6ca53" style="width: 100.0%; height: 100.0%;">142.251.54.99 Mountain View, United States RTT: 13.666666666666666 ms</div>`)[0];
+                popup_e67461a115266b59fffb2c2aa7152fc1.setContent(html_d0f4c37973140fd6bd484c5a52f6ca53);
+            
+        
+
+        circle_marker_a5b4f4d9fe2133b6a04e6381bc5dbc2d.bindPopup(popup_e67461a115266b59fffb2c2aa7152fc1)
+        ;
+
+        
+    
+    
+            var poly_line_7adf75b127d12056d4dd4dc56a7d4703 = L.polyline(
+                [[37.4225, -122.085], [37.4225, -122.085]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+            poly_line_7adf75b127d12056d4dd4dc56a7d4703.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+    
+            var circle_marker_156196f347a93f8a96d226000f1722df = L.circleMarker(
+                [39.03, -77.5],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+        var popup_7d9014b41e661c8f2421691eff183a24 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_605d3d0004c402e08945f9bc0e23254c = $(`<div id="html_605d3d0004c402e08945f9bc0e23254c" style="width: 100.0%; height: 100.0%;">8.8.8.8 Ashburn, United States RTT: 13.666666666666666 ms</div>`)[0];
+                popup_7d9014b41e661c8f2421691eff183a24.setContent(html_605d3d0004c402e08945f9bc0e23254c);
+            
+        
+
+        circle_marker_156196f347a93f8a96d226000f1722df.bindPopup(popup_7d9014b41e661c8f2421691eff183a24)
+        ;
+
+        
+    
+    
+            var poly_line_010c8685ffa6b37ddd24d04e8a6f5e26 = L.polyline(
+                [[37.4225, -122.085], [39.03, -77.5]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_f7ec32a44633478193aa6c589c6e0660);
+        
+    
+            poly_line_010c8685ffa6b37ddd24d04e8a6f5e26.setText(
+                "\u27a4",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "black",
+  "font-weight": "bold",
+  "font-size": "12",
+},
+}
+            );
+        
+</script>
+</html>
